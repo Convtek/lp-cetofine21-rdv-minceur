@@ -3,7 +3,7 @@
 Aperçu de relecture de la LP "bilan minceur offert", servi sur
 **https://convtek.github.io/lp-cetofine21-bilan-minceur/** (GitHub Pages, branche `main`, racine).
 
-- Build en **mode démo** : les créneaux sont simulés et un bandeau "Mode démo" est affiché. Aucun rendez-vous n'est réservé
+- Prise de rendez-vous : le Calendly du client (`bilan-minceur-cetofine21/gratuit`) est intégré dans la fenêtre "Je réserve". **Un rendez-vous pris ici est un vrai rendez-vous** dans l'agenda du client
 - Page de campagne : `noindex, nofollow` et `robots.txt` en `Disallow: /`
 - Canonique, og:url et og:image réécrits sur l'adresse github.io
 - Pas de fichier `CNAME` : ne jamais en ajouter ici (le domaine lp.cetofine.com appartient au dépôt de la LP offre)
@@ -14,7 +14,7 @@ Aperçu de relecture de la LP "bilan minceur offert", servi sur
 Depuis `05-Exports/cetofine21-lead-bilan` :
 
 ```
-npm run build:demo
+npm run build
 ```
 
 puis copier le contenu de `dist/` ici sans `CNAME`, sans écraser `README.md` ni `.nojekyll`,

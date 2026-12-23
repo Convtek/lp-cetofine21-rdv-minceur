@@ -7,7 +7,7 @@ Aperçu de relecture de la LP "bilan minceur offert", servi sur
 - Page de campagne : `noindex, nofollow` et `robots.txt` en `Disallow: /`
 - Canonique, og:url et og:image réécrits sur l'adresse github.io
 - Pas de fichier `CNAME` : ne jamais en ajouter ici (le domaine lp.cetofine.com appartient au dépôt de la LP offre)
-- GTM de la boutique non chargé (réservé aux domaines cetofine.com)
+- GTM-PV8VWC3 chargé aussi sur cet aperçu : les visites remontent dans les outils du client
 
 ## Republier après une modification
 

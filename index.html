@@ -27,23 +27,16 @@
     <meta property="og:locale" content="fr_FR" />
 
     <!-- GTM HEAD -->
-    <!-- Conteneur GTM de la boutique (GTM-PV8VWC3), repris tel qu'il est chargé sur www.cetofine.com (relevé le 2026-11-12).
-         Servi depuis le domaine du client (devle.cetofine.com), pas depuis googletagmanager.com.
-         Les cookies d'attribution sont posés dès la landing et partagés avec la boutique (domaine .cetofine.com). -->
+    <!-- Conteneur GTM-PV8VWC3 : script fourni par l'opérateur le 2026-12-23. Il remplace le chargement par
+         devle.cetofine.com (ne jamais remettre les deux : visites comptées en double). Actif aussi sur l'aperçu.
+         La ligne gtm.start vient du code GTM standard : sans elle, les balises "toutes les pages" ne partent pas. -->
     <script>
-      // Chargé seulement sur le domaine du client : les aperçus locaux et de relecture n'envoient rien
-      // dans le GTM de la boutique (GA4, Ads, Meta)
-      if (/(^|\.)cetofine\.com$/.test(location.hostname)) (function (w, d, s, l, i) {
-        w[l] = w[l] || []
-        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' })
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != 'dataLayer' ? '&l=' + l : ''
-        j.async = true
-        j.src = 'https://devle.cetofine.com/basldo7nt78cj2e.js?awl=' + i.replace(/^GTM-/, '') + dl
-        f.parentNode.insertBefore(j, f)
-      })(window, document, 'script', 'dataLayer', 'GTM-PV8VWC3')
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PV8VWC3"></script>
     <!-- End GTM HEAD -->
     <script type="module" crossorigin src="./index-i1eQp3hs.js"></script>
     <link rel="stylesheet" crossorigin href="./index-Dl_p_wBS.css">
